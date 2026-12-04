@@ -169,8 +169,9 @@ run; treat them as a rough snapshot, not something to keep exact.
 - **Links waiting on publishers.** "Leadership as Coordination Control"
   (TMLR) still links to arXiv 2606.19111 in both the news entry and the card
   until the camera-ready lands on OpenReview. "What Crosses Borders on
-  Netflix?" (ICWSM 2027) has no preprint yet, so its November 2026 news title
-  is plain text and it is not in `overrides.yml` until Scholar picks it up.
+  Netflix?" (ICWSM 2027) links to arXiv 2612.04986 in its November 2026 news
+  entry; swap in the AAAI proceedings link once it is out. It is not in
+  `overrides.yml` until Scholar picks it up.
 - Press carousel on the home page still has only the three Nature covers —
   adding more needs outlet, year, blurb, URL, and an image from Haewoon.
 - `/publications` renders all ~140 papers in one page. Year-collapse or
