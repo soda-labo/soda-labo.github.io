@@ -8,10 +8,10 @@ const members = loadMembers();
 ---
 
 <Base title="Team · SoDA Lab" description="Faculty, PhD students, visitors, and alumni of the Social Data and AI Lab at Indiana University Bloomington.">
-  <Masthead title="Team" lede="The people behind SoDA Lab." />
+  <Masthead title="Team" lede={`${members.faculty.length} faculty and ${members.phd_students.length} PhD students, with the postdocs, visitors, and students who have worked with us.`} />
 
   <section class="mb-14">
-    <h2 class="mb-5 border-b pb-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-ink-faint)]" style="border-color: var(--color-rule);">Faculty</h2>
+    <h2 class="mb-5 border-b pb-2 text-xl font-semibold tracking-tight text-[var(--color-ink)]" style="border-color: var(--color-rule);">Faculty</h2>
     {/* Two cards side by side only once each card is wide enough for a photo
         and a readable text column; below 1024px a card spans the row. Below
         640px the photo stacks above the text, or the text column collapses to
@@ -47,7 +47,7 @@ const members = loadMembers();
             </ul>
             {f.education && f.education.length > 0 && (
               <div class="mt-3 text-base text-[var(--color-ink-soft)]">
-                <div class="text-xs font-semibold uppercase tracking-wide text-[var(--color-ink-faint)]">Background</div>
+                <div class="text-sm font-medium text-[var(--color-ink-faint)]">Background</div>
                 <ul class="mt-1.5 list-disc space-y-1 pl-4 marker:text-[var(--color-ink-faint)]">
                   {f.education.map((e) => <li set:html={e} />)}
                 </ul>
@@ -60,20 +60,12 @@ const members = loadMembers();
   </section>
 
   <section class="mb-14">
-    <h2 class="mb-5 border-b pb-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-ink-faint)]" style="border-color: var(--color-rule);">PhD Students</h2>
-    <ul class="grid gap-x-6 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+    <h2 class="mb-5 border-b pb-2 text-xl font-semibold tracking-tight text-[var(--color-ink)]" style="border-color: var(--color-rule);">PhD students</h2>
+    <ul class="grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
       {members.phd_students.map((s) => (
-        <li class="flex items-center gap-3">
-          <div class="grid h-10 w-10 shrink-0 place-items-center bg-[var(--color-ink)] text-[11px] font-bold tracking-wider text-[var(--color-paper)]">
-            {/* Strip parenthetical nicknames like "Shirui (Olivia) Zhou" so
-                the initials don't include "(". Then take the first letter of
-                each remaining word, up to two. */}
-            {s.name.replace(/\([^)]*\)/g, " ").split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("")}
-          </div>
-          <div class="min-w-0">
-            <div class="text-base font-medium text-[var(--color-ink)]">{s.name}</div>
-            {s.website && <a href={s.website} class="text-xs text-[var(--color-accent)] hover:underline" target="_blank" rel="noopener">website</a>}
-          </div>
+        <li class="flex flex-wrap items-baseline gap-x-2.5 text-base">
+          <span class="font-medium text-[var(--color-ink)]">{s.name}</span>
+          {s.website && <a href={s.website} class="text-sm text-[var(--color-accent)] hover:underline" target="_blank" rel="noopener">Website</a>}
         </li>
       ))}
     </ul>
@@ -81,12 +73,11 @@ const members = loadMembers();
 
   {members.visitors.length > 0 && (
     <section class="mb-14">
-      <h2 class="mb-5 border-b pb-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-ink-faint)]" style="border-color: var(--color-rule);">Visitors</h2>
+      <h2 class="mb-5 border-b pb-2 text-xl font-semibold tracking-tight text-[var(--color-ink)]" style="border-color: var(--color-rule);">Visitors</h2>
       <ul class="space-y-2 text-base text-[var(--color-ink-soft)]">
         {members.visitors.map((v) => (
           <li>
-            {v.name}
-            {v.affiliation && <span class="text-[var(--color-ink-faint)]"> · {v.affiliation}</span>}
+            {v.name}{v.affiliation && <span class="text-[var(--color-ink-faint)]">, {v.affiliation}</span>}
           </li>
         ))}
       </ul>
@@ -94,7 +85,7 @@ const members = loadMembers();
   )}
 
   <section>
-    <h2 class="mb-5 border-b pb-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-ink-faint)]" style="border-color: var(--color-rule);">Alumni</h2>
+    <h2 class="mb-5 border-b pb-2 text-xl font-semibold tracking-tight text-[var(--color-ink)]" style="border-color: var(--color-rule);">Alumni</h2>
 
     <div class="space-y-6 text-base">
       <div>
@@ -104,8 +95,7 @@ const members = loadMembers();
             <li>
               {a.website ? (
                 <a href={a.website} class="hover:text-[var(--color-accent)]" target="_blank" rel="noopener">{a.name}</a>
-              ) : a.name}
-              {a.now && <span class="text-[var(--color-ink-faint)]"> · {a.now}</span>}
+              ) : a.name}{a.now && <span class="text-[var(--color-ink-faint)]">, {a.now}</span>}
             </li>
           ))}
         </ul>
@@ -116,9 +106,7 @@ const members = loadMembers();
         <ul class="space-y-1 text-[var(--color-ink-soft)]">
           {members.alumni.visitors.map((a) => (
             <li>
-              {a.name}
-              {a.affiliation && <span class="text-[var(--color-ink-faint)]"> · {a.affiliation}</span>}
-              {a.year && <span class="text-[var(--color-ink-faint)]"> · {a.year}</span>}
+              {a.name}{a.affiliation && <span class="text-[var(--color-ink-faint)]">, {a.affiliation}</span>}{a.year && <span class="text-[var(--color-ink-faint)]">, {a.year}</span>}
             </li>
           ))}
         </ul>
@@ -128,7 +116,7 @@ const members = loadMembers();
         <h3 class="mb-2 font-medium text-[var(--color-ink)]">Graduate students (SMU)</h3>
         <ul class="space-y-1 text-[var(--color-ink-soft)]">
           {members.alumni.graduate_smu.map((a) => (
-            <li>{a.name}{a.year && <span class="text-[var(--color-ink-faint)]"> · {a.year}</span>}</li>
+            <li>{a.name}{a.year && <span class="text-[var(--color-ink-faint)]">, {a.year}</span>}</li>
           ))}
         </ul>
       </div>
@@ -137,7 +125,7 @@ const members = loadMembers();
         <h3 class="mb-2 font-medium text-[var(--color-ink)]">Undergraduate students (SMU)</h3>
         <ul class="space-y-1 text-[var(--color-ink-soft)]">
           {members.alumni.undergraduate_smu.map((a) => (
-            <li>{a.name}{a.year && <span class="text-[var(--color-ink-faint)]"> · {a.year}</span>}</li>
+            <li>{a.name}{a.year && <span class="text-[var(--color-ink-faint)]">, {a.year}</span>}</li>
           ))}
         </ul>
       </div>

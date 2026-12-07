@@ -10,7 +10,7 @@ const total = years.reduce((n, y) => n + y.items.length, 0);
 <Base title="News · SoDA Lab" description="Everything the SoDA Lab has announced, newest first.">
   <Masthead
     title="News"
-    lede={`${total} entries since ${years[years.length - 1]?.year}. The home page carries the last twelve months; this is all of it.`}
+    lede={`${total} entries since ${years[years.length - 1]?.year}. The home page shows the most recent; this is all of it.`}
   />
 
   {years.map(({ year, items }) => (
@@ -57,12 +57,10 @@ const total = years.reduce((n, y) => n + y.items.length, 0);
   }
 
   .entry-date {
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 500;
     color: var(--color-ink-faint);
-    padding-top: 0.2rem;
+    padding-top: 0.15rem;
   }
 
   .entry-body {

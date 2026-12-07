@@ -18,7 +18,7 @@ const year = new Date().getFullYear();
       </p>
       <p class="colophon-line">
         <Email user="hwkwak" host="iu.edu" class="footer-link" />
-        <span aria-hidden="true">&ensp;·&ensp;</span>
+        <span class="colophon-gap"></span>
         <Email user="jisunan" host="iu.edu" class="footer-link" />
       </p>
     </div>
@@ -77,13 +77,12 @@ const year = new Date().getFullYear();
   .footer-action:hover { background-color: var(--color-accent-deep); }
   @media (min-width: 768px) { .footer-action { align-self: auto; } }
 
+  .colophon-gap { display: inline-block; width: 1.25rem; }
+
   .colophon-fine {
     padding-top: 1rem;
     border-top: 1px solid color-mix(in srgb, var(--color-on-board) 14%, transparent);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+    font-size: 12px;
     color: var(--color-on-board-faint);
   }
 </style>

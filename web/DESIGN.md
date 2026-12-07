@@ -278,8 +278,7 @@ the rendered ground, felt included, rather than trusting the token.
 **Label/Mono Font:** none. There is no monospace in this system.
 
 **Character:** Archivo is hall signage — tight, weighted, slightly negative
-tracking on anything large, wide positive tracking on anything small and
-uppercase. Literata is what is actually printed on the sheet: a serif at a real
+tracking on anything large, plain sentence case on anything small. Literata is what is actually printed on the sheet: a serif at a real
 measure, for text a visitor stops to read. Both load from Google Fonts with
 `display=swap` and a non-render-blocking preload.
 
@@ -293,16 +292,19 @@ measure, for text a visitor stops to read. Both load from Google Fonts with
   `text-wrap: balance`.
 - **Section heading** (600, 18–24px, `tracking-tight`): in-page section names
   on team, openings, and the home featured strip.
-- **Reading body** (`.read`, Literata 400, 16px, 1.6, `max-width: 68ch`): lab
-  statement, abstracts, research copy.
+- **Reading body** (Literata 400, 16px, 1.6): lab statement and abstracts via
+  `.read` (`max-width: 64ch`), and the prose on /research, which sets
+  `--font-read` on its own paragraphs. /openings stays in Archivo: Literata
+  was tried there in December 2026 and rejected.
 - **UI body** (Archivo 400, 16px / 15px / 13px, 1.6): lists, metadata, author
   strings — anything that is scanned rather than read.
-- **Label** (600–700, 11px, `0.14em`, uppercase): nav destinations, section
-  labels, dates, the footer copyright, the filter disclosure, the notice head.
-  The 11px/`0.14em` pairing is the house label; smaller tracking variants exist
-  where the label sits inline with content (`0.1em` on the author strip and the
-  track tag, `0.12em` on the research kicker and stamps, `0.08em` on the board
-  tag).
+- **Label** (500–600, 12–14px, sentence case, no tracking): nav destinations
+  (14px), dates and the research kicker (13px), track tags, stamps, the filter
+  disclosure and the footer copyright (12px), the notice head (13px/600).
+  Labels were 11px tracked uppercase until December 2026; a design audit
+  flagged that as the commonest tell of a generated page, and the same topic
+  name was sentence case in a filter chip and uppercase on the board below it.
+  Nothing on the site is set in uppercase now.
 
 ### Named Rules
 
@@ -316,9 +318,12 @@ controls); Literata speaks for the sheet (anything set with `.read`). A block
 does not switch voice mid-way, and a caption never gets the serif.
 
 **The Measure Rule.** Literata reading text is capped at `64ch` by `.read`
-(about 78 characters; `68ch` ran to 83, past the ~80 ceiling); the Archivo
-body on /openings uses the full page column so its copy aligns with the
-availability and application panels; news archive entries are capped at `64ch`; the
+(about 78 characters; `68ch` ran to 83, past the ~80 ceiling); /openings
+splits at 1024px into a reading column and a sticky `21rem` rail carrying the
+availability notice and the apply panel, which keeps its Archivo body near 80
+characters (the full column ran to about 125, and a single `41rem` column left
+40% of the page empty); below 1024px the rail leads the page;
+news archive entries are capped at `64ch`; the
 masthead lede at `52ch`. A paragraph with no measure cap is a bug. Running text
 (`p`, `li`, `dd`) sets `text-wrap: pretty` so a paragraph never ends on one
 word, and every `h1`–`h3` sets `text-wrap: balance`.
@@ -411,7 +416,7 @@ contrast, not its corners.
 ### Chips
 Two distinct chips, both square, both text-in-ink:
 - **Track tag** (on a board, `.track-tag`): a `0.6rem` colour swatch followed by
-  the topic name in 11px / `0.1em` uppercase ink-faint. It is an `<a href>` to
+  the topic name in 12px / 500 sentence-case ink-faint. It is an `<a href>` to
   `/publications?topic=…`; on the publications page itself the script calls
   `preventDefault()` and toggles the filter in place, syncing state to the URL.
 - **Filter chip** (`.track-btn` / `.plain-btn`): stock ground, 1px rule border,
@@ -438,8 +443,8 @@ marker is suppressed.
 
 ### Navigation
 The header is a full-width fabric strip. The lab mark sits on a `2.75rem`
-stock square — a badge printed on paper and pinned up. Destinations are 11px
-uppercase `0.14em` labels in on-board-soft; hover raises them to full ink over
+stock square — a badge printed on paper and pinned up. Destinations are 14px
+medium sentence-case labels in on-board-soft; hover raises them to full ink over
 a 7% ink wash; the current destination gets a solid navy block with paper
 text, which is the hall's "you are here" and the only colour the strip carries.
 Below 768px the strip collapses to a hamburger toggle and a stacked panel
@@ -449,8 +454,9 @@ separated by a 14%-ink hairline.
 The system's defining object. One size for every paper: a 5.5rem figure,
 a 19px title, the author string, a metadata line, the abstract, and the track
 tags. Lab members' names inside the author string are bolded to ink; the venue
-is italic; the metadata line is a single ink-faint run of venue · year ·
-citations in tabular figures.
+is italic; the metadata line is ink-faint: the venue, then the citation count
+after a gap, in tabular figures. The year is printed only when the venue string
+does not already contain it, which it almost always does.
 
 **The One Size Rule.** Every board is the same size. Until October 2026 boards
 were sized by citation count (>= 500 landmark, >= 100 major); the lab removed
@@ -487,11 +493,11 @@ The rule does not live on the `<ul>`: a bordered wrapper leaves its first child
 flush against the line.
 
 ### News sheet and the news archive (`/news`)
-The home column carries the last twelve months, or six entries if twelve months
-holds fewer (`recentNews()` in `src/lib/news.ts`). The floor is not cosmetic:
-2025 carries a single entry, and a strict window would empty this column beside
-the reading sheet it balances. At the current corpus the window yields six and
-the two columns land within 17px of each other.
+The home column carries the six newest entries (`recentNews()` in
+`src/lib/news.ts`), which is about the height of the reading sheet beside it.
+It was a twelve-month window with a floor of six until December 2026; a busy
+year put fifteen entries in the window and ran the column some 800px past the
+sheet.
 
 `/news` is the same material at full length: a fabric masthead, then one stock
 sheet per year with a `8.5rem` date column beside the entry, collapsing to a
@@ -516,7 +522,9 @@ with a bare heading on the floor.
 ### Research section head and kicker
 Section heads are a single horizontal row (`auto 1fr`): the heading, then a
 1px rule running to the column's edge, aligned with every other divider on the
-page. Laid out across, never stacked.
+page. Laid out across, never stacked. Exactly two children: a third (the
+"Horizons" label the second head carried until December 2026) wraps the heading
+onto a second row.
 
 **The Unnumbered Area Rule.** Each research area carries a track label below
 its `h3`: a 9px swatch in the area's primary track colour (`--track`) and the
@@ -599,8 +607,6 @@ the only autoplaying thing on the site checks the reduced-motion query first.
 
 ### Accepted deviations
 Recorded so a future editor does not "fix" them blindly:
-- **Uppercase navigation and labels.** Uppercase micro-type is normally a smell;
-  here it is hall signage grammar and it is deliberate at 11px / `0.14em`.
 - **Violet and indigo in the taxonomy.** `#7c3aed` and `#4f46e5` are inherited
   brand commitments that now encode data rather than mood. They stay because
   the swatch-only rule makes their hue irrelevant to legibility.

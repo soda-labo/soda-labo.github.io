@@ -112,8 +112,7 @@ of them** — without it new papers can never get authors or links.
   headline is injected with `set:html`). Paper titles are wrapped in escaped
   double quotes that sit *outside* the anchor, so the link text is exactly the
   title; venue and conference links are not titles and stay unquoted. The home
-  page shows the last twelve months or six entries, whichever is more
-  (`recentNews()`), and `/news` carries everything grouped by year, so nothing
+  page shows the six newest entries (`recentNews()`), and `/news` carries everything grouped by year, so nothing
   needs pruning as the file grows.
 - **Descriptions** — 200–350 chars, lab voice: open with a question or hook,
   then what we did and what we found. No em dashes anywhere on the site.
@@ -172,6 +171,11 @@ run; treat them as a rough snapshot, not something to keep exact.
   Netflix?" (ICWSM 2027) links to arXiv 2612.04986 in its November 2026 news
   entry; swap in the AAAI proceedings link once it is out. It is not in
   `overrides.yml` until Scholar picks it up.
+- **Fall 2028 PhD notice.** `/openings` says the Fall 2027 cycle is closed and
+  nothing about the next one, on purpose: the cycle is still running at the
+  school level (Luddy decisions come February to March 2027). Once it is over,
+  add the Fall 2028 notice to the "Current availability" box and remove the
+  `line-through` from the Timeline steps.
 - Press carousel on the home page still has only the three Nature covers —
   adding more needs outlet, year, blurb, URL, and an image from Haewoon.
 - `/publications` renders all ~140 papers in one page. Year-collapse or

@@ -28,7 +28,7 @@ const isCurrent = (href: string) =>
       <span class="flex flex-col leading-none">
         <span class="text-xl font-semibold tracking-tight" style="color: var(--color-on-board);">SoDA Lab</span>
         <span
-          class="mt-1 hidden text-[11px] font-medium tracking-[0.14em] uppercase sm:inline"
+          class="mt-1 hidden text-[13px] sm:inline"
           style="color: var(--color-on-board-faint);"
         >Social Data &amp; AI</span>
       </span>
@@ -55,7 +55,7 @@ const isCurrent = (href: string) =>
     </button>
 
     <nav class="hidden md:block" aria-label="Primary">
-      <ul class="flex items-stretch gap-0.5 text-[11px] font-semibold tracking-[0.14em] uppercase">
+      <ul class="flex items-stretch gap-0.5 text-sm font-medium">
         {navItems.map((item) => (
           <li>
             <a
@@ -73,7 +73,7 @@ const isCurrent = (href: string) =>
 
   <nav id="primary-nav" class="hidden md:hidden" aria-label="Primary">
     <ul
-      class="mx-auto max-w-5xl px-6 text-[13px] font-semibold tracking-[0.14em] uppercase"
+      class="mx-auto max-w-5xl px-6 text-base font-medium"
       style="border-top: 1px solid color-mix(in srgb, var(--color-on-board) 14%, transparent); padding-top: 0.75rem; padding-bottom: 0.75rem;"
     >
       {navItems.map((item) => (

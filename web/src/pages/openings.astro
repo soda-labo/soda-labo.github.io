@@ -10,6 +10,46 @@ import Email from "../components/Email.astro";
     lede="PhD recruiting for Fall 2027 has closed. We recruit PhD students interested in studying social phenomena through data and AI every year, and postdoc and visiting positions open from time to time; current availability is below."
   />
 
+  <div class="openings-col">
+  {/* The two facts a visitor came for, what is open and how to apply, ride
+      beside the reading column on a wide screen and lead it on a phone. */}
+  <aside class="op-rail" aria-label="Availability and how to apply">
+    {/* Current availability — one place to edit when the status changes.
+        The role bullets below stay generic; check here for what's open. */}
+    <div class="notice">
+      <p class="notice-head">Current availability</p>
+      <ul class="notice-list">
+        <li>
+          <span class="stamp is-open">Open</span>
+          Visiting scholars and visiting students. The earliest term we can host is
+          <strong>Fall 2027</strong>.
+        </li>
+        <li>
+          <span class="stamp is-closed">Closed</span>
+          Postdoc positions.
+        </li>
+        <li>
+          <span class="stamp is-closed">Closed</span>
+          PhD admissions for Fall 2027: interviews are complete, and all candidates have been
+          notified by email. New inquiries will be considered for the next cycle.
+        </li>
+      </ul>
+    </div>
+    <div class="apply">
+      <p class="notice-head">How to apply</p>
+      <div class="apply-body">
+      <Email user="soda.sci.lab" host="gmail.com" class="apply-action" />
+      <p class="apply-note">Send these three things:</p>
+      <ul class="apply-list">
+        <li>Your CV</li>
+        <li>A short research statement: your interests, academic and career goals, and relevant skills</li>
+        <li>Which research direction interests you most, and why</li>
+      </ul>
+      </div>
+    </div>
+  </aside>
+
+  <div class="op-main">
   <section class="mb-12">
     <h2 class="mb-3 text-lg font-semibold text-[var(--color-ink)]">Research directions</h2>
     <p class="text-base leading-relaxed text-[var(--color-ink-soft)]">
@@ -24,29 +64,6 @@ import Email from "../components/Email.astro";
 
   <section class="mb-12">
     <h2 class="mb-3 text-lg font-semibold text-[var(--color-ink)]">Who we're looking for</h2>
-
-    {/* Current availability — one place to edit when the status changes.
-        The role bullets below stay generic; check here for what's open. */}
-    <div class="notice mb-6">
-      <p class="notice-head">Current availability</p>
-      <ul class="notice-list">
-        <li>
-          <span class="stamp is-closed">Closed</span>
-          Visiting scholars, visiting students, and IU undergraduate / master's
-          collaborations. We are on parental leave through <strong>Fall 2026</strong>;
-          the earliest semester we can host is <strong>Spring 2027</strong>.
-        </li>
-        <li>
-          <span class="stamp is-closed">Closed</span>
-          Postdoc positions.
-        </li>
-        <li>
-          <span class="stamp is-closed">Closed</span>
-          PhD admissions for Fall 2027: interviews are complete, and all candidates have been
-          notified by email. New inquiries will be considered for the next cycle.
-        </li>
-      </ul>
-    </div>
 
     <ul class="space-y-3 text-base leading-relaxed text-[var(--color-ink-soft)]">
       <li>
@@ -95,24 +112,6 @@ import Email from "../components/Email.astro";
   </section>
 
   <section class="mb-12">
-    <h2 class="mb-3 text-lg font-semibold text-[var(--color-ink)]">How to apply</h2>
-    <div class="apply">
-      <Email user="soda.sci.lab" host="gmail.com" class="apply-action" />
-      <p class="apply-note">Send these three things:</p>
-      <ul class="apply-list">
-        <li>Your CV</li>
-        <li>A short research statement: your interests, academic and career goals, and relevant skills</li>
-        <li>Which research direction interests you most, and why</li>
-      </ul>
-    </div>
-    <p class="mt-4 text-base leading-relaxed text-[var(--color-ink-soft)]">
-      For PhD program details at the Luddy School of Informatics, Computing, and Engineering at IU
-      Bloomington, see the
-      <a href="https://luddy.iu.edu/admissions/graduate/index.html" class="inline-link" target="_blank" rel="noopener">Admissions page</a>.
-    </p>
-  </section>
-
-  <section class="mb-12">
     <h2 class="mb-3 text-lg font-semibold text-[var(--color-ink)]">Timeline</h2>
     <p class="text-base leading-relaxed text-[var(--color-ink-soft)]">
       Our PhD admissions cycle for the following Fall typically runs on this schedule:
@@ -120,29 +119,34 @@ import Email from "../components/Email.astro";
     <ol class="mt-4 space-y-3 text-base leading-relaxed text-[var(--color-ink-soft)]">
       {/* Past steps of the current cycle: struck through. Remove line-through when the next cycle starts. */}
       <li class="flex flex-col gap-1 line-through sm:flex-row sm:gap-4">
-        <span class="shrink-0 pt-1 sm:w-44 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-ink-faint)]">Through October</span>
+        <span class="tl-when shrink-0 sm:w-44 text-[13px] font-medium text-[var(--color-ink-faint)]">Through October</span>
         <span>Email us your CV, research statement, and the direction you're most interested in.</span>
       </li>
       <li class="flex flex-col gap-1 line-through sm:flex-row sm:gap-4">
-        <span class="shrink-0 pt-1 sm:w-44 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-ink-faint)]">Early November</span>
+        <span class="tl-when shrink-0 sm:w-44 text-[13px] font-medium text-[var(--color-ink-faint)]">Early November</span>
         <span>We reply and shortlist candidates we'd like to talk with.</span>
       </li>
       <li class="flex flex-col gap-1 line-through sm:flex-row sm:gap-4">
-        <span class="shrink-0 pt-1 sm:w-44 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-ink-faint)]">Mid- to late November</span>
+        <span class="tl-when shrink-0 sm:w-44 text-[13px] font-medium text-[var(--color-ink-faint)]">Mid- to late November</span>
         <span>Zoom conversations with shortlisted candidates.</span>
       </li>
       <li class="flex flex-col gap-1 sm:flex-row sm:gap-4">
-        <span class="shrink-0 pt-1 sm:w-44 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-ink-faint)]">Mid-December</span>
+        <span class="tl-when shrink-0 sm:w-44 text-[13px] font-medium text-[var(--color-ink-faint)]">Mid-December</span>
         <span>Submit the formal application through the Luddy School.</span>
       </li>
       <li class="flex flex-col gap-1 sm:flex-row sm:gap-4">
-        <span class="shrink-0 pt-1 sm:w-44 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-ink-faint)]">February – March</span>
+        <span class="tl-when shrink-0 sm:w-44 text-[13px] font-medium text-[var(--color-ink-faint)]">February – March</span>
         <span>Admissions decisions are issued by the Luddy School.</span>
       </li>
     </ol>
     <p class="notice notice-plain mt-4 text-base">
       <strong>Earlier is better.</strong> Inquiries that arrive after the end of October are unlikely
       to get a Zoom meeting before the December deadline.
+    </p>
+    <p class="mt-4 text-base leading-relaxed text-[var(--color-ink-soft)]">
+      The formal application goes through the school. For PhD program details at the Luddy School of Informatics, Computing, and Engineering at IU
+      Bloomington, see the
+      <a href="https://luddy.iu.edu/admissions/graduate/index.html" class="inline-link" target="_blank" rel="noopener">Admissions page</a>.
     </p>
   </section>
 
@@ -207,9 +211,45 @@ import Email from "../components/Email.astro";
       </div>
     </dl>
   </section>
+  </div>
+  </div>
 </Base>
 
 <style>
+  /* The page uses the full column so its prose lines up with the availability
+     and application panels. A 41rem reading column was tried in December 2026
+     and read as cramped, with the right 40% of the page left empty. */
+  /* The body stays in Archivo. Literata was tried here in December 2026 and
+     sat awkwardly at this line length beside the Archivo panels. */
+  .openings-col .tl-when { padding-top: 0.15rem; }
+
+  /* Wide screens: reading column plus a rail, the same split the home page
+     uses. The full 64rem column ran the body to ~125 characters a line; a
+     single narrow column left 40% of the page empty. This uses the width and
+     keeps the measure. */
+  .op-rail {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-bottom: 3rem;
+  }
+  @media (min-width: 1024px) {
+    .openings-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 21rem;
+      column-gap: 3.5rem;
+      align-items: start;
+    }
+    .op-main { grid-column: 1; grid-row: 1; }
+    .op-rail {
+      grid-column: 2;
+      grid-row: 1;
+      margin-bottom: 0;
+      position: sticky;
+      top: 1.5rem;
+    }
+  }
+
   /* A pinned notice on the board: ink rule, stock ground, and a stamp per row
      so a closed door reads closed instead of being quietly absent. */
   /* A coloured left bar is the category's default callout, so the notice is
@@ -224,10 +264,8 @@ import Email from "../components/Email.astro";
     background-color: var(--color-ink);
     color: var(--color-paper);
     padding: 0.45rem 1.15rem;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 600;
   }
   .notice-list { padding: 0 1.15rem 1rem; }
   .notice-plain { padding: 0.8rem 1.15rem; color: var(--color-ink-soft); }
@@ -244,11 +282,9 @@ import Email from "../components/Email.astro";
     display: inline-block;
     margin-right: 0.5rem;
     padding: 0.1rem 0.4rem;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    vertical-align: 0.1em;
+    font-size: 12px;
+    font-weight: 600;
+    vertical-align: 0.05em;
   }
   /* Closed and Open differ by form, not only by hue. With a navy accent a
      solid ink Closed and a solid navy Open were two dark blocks a reader
@@ -264,8 +300,8 @@ import Email from "../components/Email.astro";
   .apply {
     background-color: var(--color-paper);
     box-shadow: inset 0 0 0 1px var(--color-rule);
-    padding: 1.15rem;
   }
+  .apply-body { padding: 1.15rem; }
   .apply :global(.apply-action) {
     display: inline-block;
     background-color: var(--color-accent);

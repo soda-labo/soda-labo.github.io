@@ -54,18 +54,15 @@ function parseDate(raw: string): number {
   return Date.UTC(year, month, day || 1);
 }
 
-/** Entries from the last `months`, but never fewer than `min`.
+/** The newest `count` entries, for the home page's news column.
  *
- *  A strict window alone is wrong for this lab: 2025 carries a single entry,
- *  and a quiet year would leave the home page's news column nearly empty next
- *  to the reading column it is meant to balance. The floor keeps the column
- *  standing; the window keeps a busy year from running long.
+ *  This was a twelve-month window with a floor of six. A busy year broke it:
+ *  by December 2026 the window held fifteen entries and the column ran some
+ *  800px past the reading sheet beside it. Six entries is about the height of
+ *  that sheet, and /news carries the rest.
  */
-export function recentNews(items: NewsItem[], months = 12, min = 6): NewsItem[] {
-  const cutoff = new Date();
-  cutoff.setMonth(cutoff.getMonth() - months);
-  const within = items.filter((n) => n.sortKey >= cutoff.getTime());
-  return within.length >= min ? within : items.slice(0, min);
+export function recentNews(items: NewsItem[], count = 6): NewsItem[] {
+  return items.slice(0, count);
 }
 
 /** Newest-first years, each with its entries, for the archive page. */

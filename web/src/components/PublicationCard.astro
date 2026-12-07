@@ -25,6 +25,9 @@ function boldifyAuthors(authors: string): string {
 
 const authorsHtml = boldifyAuthors(pub.authors);
 const primaryTopic = pub.tags[0];
+// Most venue strings already end in the year ("EMNLP Findings, 2026"), so
+// printing the year again beside them read as "2026 · 2026" on every board.
+const showYear = pub.year && !(pub.venue && pub.venue.includes(String(pub.year)));
 
 const searchText = [
   pub.title, pub.authors, pub.venue,
@@ -77,14 +80,15 @@ const searchText = [
       {pub.authors && <p class="pub-authors" set:html={authorsHtml} />}
 
       <p class="pub-meta">
-        {pub.venue && <span class="pub-venue">{pub.venue}</span>}
-        {pub.venue && pub.year && <span aria-hidden="true"> · </span>}
-        {pub.year && <span>{pub.year}</span>}
+        {(pub.venue || showYear) && (
+          <span>
+            {pub.venue && <span class="pub-venue">{pub.venue}</span>}
+            {pub.venue && showYear && ", "}
+            {showYear && pub.year}
+          </span>
+        )}
         {pub.citations > 0 && (
-          <>
-            <span aria-hidden="true"> · </span>
-            <span>{pub.citations.toLocaleString()} citation{pub.citations === 1 ? "" : "s"}</span>
-          </>
+          <span>{pub.citations.toLocaleString()} citation{pub.citations === 1 ? "" : "s"}</span>
         )}
       </p>
 
@@ -170,6 +174,11 @@ const searchText = [
 
   .pub-meta {
     margin-top: 0.15rem;
+    /* Venue and citation count are two facts; a gap separates them, and they
+       wrap as whole units on a narrow board. */
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 0.9rem;
     font-size: 0.8125rem;
     color: var(--color-ink-faint);
   }
@@ -191,10 +200,8 @@ const searchText = [
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 500;
     color: var(--color-ink-faint);
   }
   .track-tag:hover { color: var(--color-ink); }

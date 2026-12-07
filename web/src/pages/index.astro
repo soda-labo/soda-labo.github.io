@@ -7,8 +7,7 @@ import { loadNews, recentNews } from "../lib/news";
 
 const pubs = loadPublications();
 const featured = pubs.filter((p) => p.highlight).slice(0, 4);
-// Last twelve months, but never fewer than six: a quiet year would leave
-// this column empty beside the reading sheet it balances.
+// The six newest entries: about the height of the reading sheet beside it.
 const news = recentNews(loadNews());
 // The hall directory: each track and how many papers it holds. Counts come
 // from the corpus, so the cron keeps them true.
@@ -47,12 +46,12 @@ const press = [
       <div class="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-10">
       <div class="stock relative px-7 py-10 sm:px-12 sm:py-14">
         <h1 class="poster-title">
-          Studying social phenomena with <strong>large-scale data</strong> and <strong>AI</strong>
+          Studying social phenomena with large-scale data and AI
         </h1>
         <p class="author-strip mt-7">
-          Haewoon Kwak &nbsp;·&nbsp; Jisun An
-          <span class="block mt-1 font-normal normal-case tracking-normal" style="color: var(--color-ink-faint);">
-            Luddy School of Informatics, Computing, and Engineering &nbsp;·&nbsp; Indiana University Bloomington
+          Haewoon Kwak and Jisun An
+          <span class="block mt-1 text-[13px] font-normal" style="color: var(--color-ink-faint);">
+            Luddy School of Informatics, Computing, and Engineering, Indiana University Bloomington
           </span>
         </p>
         <div class="mt-8 flex flex-wrap gap-3 text-sm">
@@ -190,20 +189,20 @@ const press = [
 
     {news.length > 0 && (
       <aside aria-labelledby="news-heading" class="stock self-start px-6 py-6">
-        <h2 id="news-heading" class="text-[11px] font-semibold uppercase tracking-[0.14em]" style="color: var(--color-ink-faint);">
+        <h2 id="news-heading" class="tracks-head">
           News
         </h2>
         <ul class="mt-3 space-y-3 border-t pt-3" style="border-color: var(--color-rule);">
           {news.map((n) => (
             <li class="text-sm leading-relaxed">
-              <div class="text-[11px] font-semibold uppercase tracking-[0.14em]" style="color: var(--color-ink-faint);">
+              <div class="text-[13px] font-medium" style="color: var(--color-ink-faint);">
                 {n.date}
               </div>
               <div class="mt-0.5 news-item" set:html={n.headline} style="color: var(--color-ink-soft);" />
             </li>
           ))}
         </ul>
-        <a href="/news" class="news-all">All news &rarr;</a>
+        <a href="/news" class="news-all">All news</a>
       </aside>
     )}
   </section>
@@ -218,13 +217,10 @@ const press = [
       color: var(--color-ink);
       text-wrap: balance;
     }
-    .poster-title strong { font-weight: 700; }
 
     .author-strip {
-      font-size: 13px;
+      font-size: 15px;
       font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
       color: var(--color-ink-soft);
     }
 
@@ -402,7 +398,7 @@ const press = [
   <section class="pt-4 pb-12">
     <div class="mb-7 flex items-baseline justify-between border-b pb-3" style="border-color: var(--color-rule);">
       <h2 class="text-2xl font-semibold tracking-tight">Featured work</h2>
-      <a href="/publications" class="text-sm font-semibold" style="color: var(--color-accent);">All papers &rarr;</a>
+      <a href="/publications" class="text-sm font-semibold" style="color: var(--color-accent);">All papers</a>
     </div>
     <div>
       {featured.map((p, i) => <PublicationCard pub={p} board={i + 1} />)}
