@@ -60,10 +60,12 @@ def main() -> int:
     for name, sid in AUTHORS.items():
         try:
             results[name] = fetch_author(name, sid)
+            if not all(results[name].get(k) for k in ("total_citations", "h_index", "publications")):
+                raise ValueError("Incomplete Scholar response")
         except Exception as e:
             msg = f"{type(e).__name__}: {e}"
             print(f"[{name}] FAILED: {msg}", flush=True)
-            results[name] = {"error": msg, "scholar_id": sid}
+            hard_failure = True
             blocked = (
                 "captcha" in str(e).lower()
                 or "MaxTriesExceeded" in type(e).__name__

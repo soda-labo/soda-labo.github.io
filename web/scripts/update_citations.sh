@@ -17,6 +17,9 @@ echo "=== $(date -Iseconds) ==="
 echo "repo:   $REPO_ROOT"
 echo "branch: $BRANCH"
 
+[[ "$BRANCH" == main ]] || { echo "Expected main"; exit 1; }
+git -C "$REPO_ROOT" pull --ff-only origin main || exit 1
+
 # Load .env if present (API keys etc.) so child Python scripts inherit them.
 # The .env file is gitignored.
 if [[ -f "$REPO_ROOT/.env" ]]; then
@@ -105,55 +108,43 @@ PUBPIC_DIR="$REPO_ROOT/public/pubpic"
 ABSTRACTS="$SCRIPT_DIR/abstracts.json"
 if git diff --quiet -- "$DATA_FILE" "$OVERRIDES" "$ABSTRACTS" "$PUBPIC_DIR" 2>/dev/null \
    && [ -z "$(git status --porcelain -- "$PUBPIC_DIR")" ]; then
-  echo "Nothing changed — nothing to commit."
-  exit 0
-fi
-
-git diff --stat -- "$DATA_FILE" "$OVERRIDES" "$ABSTRACTS" 2>/dev/null
-git status --short -- "$PUBPIC_DIR"
-
-git add "$DATA_FILE" "$OVERRIDES" "$ABSTRACTS" "$PUBPIC_DIR"
-git commit -m "chore: refresh Scholar citations, sync overrides, optimize images ($(date +%Y-%m-%d))"
-
-# Rebase onto whatever landed on the remote since last week (edits pushed from
-# another machine, bot commits, etc.), then push. Report honestly: a silent
-# "Pushed" line on a rejected push hid a month of failures once already.
-git pull --rebase --quiet origin "$BRANCH" || {
-  echo "WARN: rebase onto origin/$BRANCH failed; resolve by hand. Not pushing." >&2
-  exit 1
-}
-if git push origin "$BRANCH"; then
-  echo "Pushed update to origin/$BRANCH."
+  echo "Lab cache unchanged. Checking personal site."
 else
-  echo "FAIL: could not push to origin/$BRANCH (commit is local only)." >&2
-  exit 1
+  git diff --stat -- "$DATA_FILE" "$OVERRIDES" "$ABSTRACTS" 2>/dev/null
+  git status --short -- "$PUBPIC_DIR"
+
+  git add "$DATA_FILE" "$OVERRIDES" "$ABSTRACTS" "$PUBPIC_DIR" || exit 1
+  git commit -m "chore: refresh Scholar citations, sync overrides, optimize images ($(date +%Y-%m-%d))" || exit 1
+
+  # Rebase onto whatever landed on the remote since last week (edits pushed from
+  # another machine, bot commits, etc.), then push. Report honestly: a silent
+  # "Pushed" line on a rejected push hid a month of failures once already.
+  git pull --rebase --quiet origin "$BRANCH" || {
+    echo "WARN: rebase onto origin/$BRANCH failed; resolve by hand. Not pushing." >&2
+    exit 1
+  }
+  if git push origin "$BRANCH"; then
+    echo "Pushed update to origin/$BRANCH."
+  else
+    echo "FAIL: could not push to origin/$BRANCH (commit is local only)." >&2
+    exit 1
+  fi
+
 fi
 
-# ── Sync Haewoon's personal site stats from the same scholar cache ───────────
-# Reads scholar_cache.json (just updated above) and rewrites the
-# data-stat="..." spans on the personal site's index.html, then pushes if
-# anything changed. No extra GS fetch — same cache, two sites.
+# Sync the personal Astro site using the exact cache from this checkout.
 PERSONAL_REPO="$HOME/Projects/haewoon.github.io"
 if [[ -f "$PERSONAL_REPO/update_stats.py" ]]; then
-  echo
-  echo "Syncing personal site stats…"
-  /usr/bin/env python3 "$PERSONAL_REPO/update_stats.py"
-  cd "$PERSONAL_REPO" || exit 0
-  if ! git diff --quiet -- index.html; then
-    git add index.html
-    git commit -m "chore: refresh Scholar stats ($(date +%Y-%m-%d))"
-    # A GitHub Action in the CV repo pushes updated PDFs/haewoon_CV.pdf here,
-    # so the remote moves on its own — always rebase before pushing.
-    git pull --rebase --quiet origin master || {
-      echo "WARN: rebase onto origin/master failed in personal repo; resolve by hand." >&2
-      exit 1
-    }
-    if git push origin master; then
-      echo "Pushed personal site update."
-    else
-      echo "FAIL: could not push personal site (commit is local only)." >&2
-      exit 1
-    fi
+  cd "$PERSONAL_REPO" || exit 1
+  [[ "$(git branch --show-current)" == master ]] || { echo "Expected master"; exit 1; }
+  git diff --cached --quiet || { echo "Personal site has staged changes"; exit 1; }
+  git pull --ff-only origin master || exit 1
+  python3 update_stats.py --cache "$DATA_FILE" || exit 1
+  if ! git diff --quiet -- src/data/scholar.json; then
+    git commit -m "chore: refresh Scholar stats ($(date +%Y-%m-%d))" -- src/data/scholar.json || exit 1
+    git pull --rebase --quiet origin master || exit 1
+    git push origin master || exit 1
+    echo "Pushed personal site update."
   else
     echo "Personal site already up to date."
   fi

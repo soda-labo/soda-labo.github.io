@@ -11,16 +11,12 @@ Last substantive update: 2026-08-22.
 | Path | Branch | What |
 |---|---|---|
 | `/Volumes/T9/Projects/soda-labo.github.io/` | `main` | **This repo.** A plain clone on the external T9 drive. Site source lives in `web/`. Push to `main` → GitHub Actions builds and deploys. |
-| `~/Projects/haewoon.github.io/` | `master` | Haewoon's personal landing card (single-file HTML, ~140 KB). Classic GitHub Pages. |
+| `~/Projects/haewoon.github.io/` | `master` | Personal Astro site, stats in `src/data/scholar.json`. |
+| `~/Projects/soda-citations/` | `main` | Dedicated local clone for the Monday launchd job. |
 
-Until November 2026 the site lived in `~/Projects/soda-labo-astro/`, which
-was not a clone but a `git worktree` of the old Jekyll checkout at
-`~/Projects/soda-labo.github.io/`, so its history sat in that folder's
-`.git`. Both were retired when the repo moved to T9.
-
-The repo, the launchd job's script, and `scripts/.venv` are all on T9, so
-**the Monday cron only works while T9 is mounted.** If the log shows
-"no such file" for `update_citations.sh`, the drive was not attached.
+Run `scripts/install_launchd.sh` from the automation clone. Its venv and
+ignored `web/.env` live on the internal drive. The job pulls main first and
+passes its own cache to the personal site. T9 can be disconnected.
 
 Backup tags: `jekyll-archive` (old Jekyll site, on the `soda-labo.github.io`
 remote) and `pre-minimal-2026` (full personal site before slimming).
