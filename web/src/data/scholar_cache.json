@@ -4,11 +4,11 @@
     "scholar_id": "dcjrz5MAAAAJ",
     "display_name": "Haewoon Kwak",
     "affiliation": "Luddy School of Informatics, Computing, and Engineering, Indiana University Bloomington",
-    "total_citations": 23721,
+    "total_citations": 23726,
     "h_index": 49,
     "i10_index": 100,
-    "num_publications": 148,
-    "fetched_in_seconds": 5.0,
+    "num_publications": 150,
+    "fetched_in_seconds": 5.8,
     "publications": [
       {
         "title": "What is Twitter, a social network or a news media?",
@@ -42,7 +42,7 @@
         "title": "Exploring cyberbullying and other toxic behavior in team competition online games",
         "year": "2015",
         "venue": "Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing …, 2015",
-        "citations": 518,
+        "citations": 517,
         "scholar_id": "dcjrz5MAAAAJ:5nxA0vEk-isC"
       },
       {
@@ -196,7 +196,7 @@
         "title": "Assessing the accuracy of four popular face recognition tools for inferring gender, age, and race",
         "year": "2018",
         "venue": "Proceedings of the International AAAI Conference on Web and Social Media 12 (1), 2018",
-        "citations": 102,
+        "citations": 103,
         "scholar_id": "dcjrz5MAAAAJ:NMxIlDl6LWMC"
       },
       {
@@ -357,7 +357,7 @@
         "title": "Precision Public Health Campaign: Delivering Persuasive Messages to Relevant Segments Through Targeted Advertisements on Social Media",
         "year": "2021",
         "venue": "JMIR formative research 5 (9), e22313, 2021",
-        "citations": 49,
+        "citations": 48,
         "scholar_id": "dcjrz5MAAAAJ:kRWSkSYxWN8C"
       },
       {
@@ -382,6 +382,13 @@
         "scholar_id": "dcjrz5MAAAAJ:dhFuZR0502QC"
       },
       {
+        "title": "Demographics of news sharing in the us twittersphere",
+        "year": "2017",
+        "venue": "Proceedings of the 28th ACM Conference on Hypertext and Social Media, 195-204, 2017",
+        "citations": 46,
+        "scholar_id": "dcjrz5MAAAAJ:JV2RwH3_ST0C"
+      },
+      {
         "title": "Two tales of the world: Comparison of widely used world news datasets GDELT and EventRegistry",
         "year": "2016",
         "venue": "Proceedings of the International AAAI Conference on Web and Social Media 10 (1), 2016",
@@ -394,13 +401,6 @@
         "venue": "US Patent App. 14/577,488, 2015",
         "citations": 46,
         "scholar_id": "dcjrz5MAAAAJ:TFP_iSt0sucC"
-      },
-      {
-        "title": "Demographics of news sharing in the us twittersphere",
-        "year": "2017",
-        "venue": "Proceedings of the 28th ACM Conference on Hypertext and Social Media, 195-204, 2017",
-        "citations": 45,
-        "scholar_id": "dcjrz5MAAAAJ:JV2RwH3_ST0C"
       },
       {
         "title": "A Survey on Predicting the Factuality and the Bias of News Media",
@@ -441,7 +441,7 @@
         "title": "Investigating toxicity changes of cross-community redditors from 2 billion posts and comments",
         "year": "2022",
         "venue": "PeerJ Computer Science 8, e1059, 2022",
-        "citations": 40,
+        "citations": 41,
         "scholar_id": "dcjrz5MAAAAJ:Mojj43d5GZwC"
       },
       {
@@ -525,7 +525,7 @@
         "title": "Inferring social media users’ demographics from profile pictures: A Face++ analysis on Twitter users",
         "year": "2017",
         "venue": "Proceedings of The 17th International Conference on Electronic Business, 140-145, 2017",
-        "citations": 28,
+        "citations": 29,
         "scholar_id": "dcjrz5MAAAAJ:YsMSGLbcyi4C"
       },
       {
@@ -550,6 +550,13 @@
         "scholar_id": "dcjrz5MAAAAJ:sSrBHYA8nusC"
       },
       {
+        "title": "A semantic embedding space based on large language models for modelling human beliefs",
+        "year": "2025",
+        "venue": "Nature Human Behaviour 9 (9), 1928-1940, 2025",
+        "citations": 25,
+        "scholar_id": "dcjrz5MAAAAJ:JQOojiI6XY0C"
+      },
+      {
         "title": "YouNICon: YouTube's CommuNIty of Conspiracy Videos",
         "year": "2023",
         "venue": "AAAI ICWSM, 2023",
@@ -562,13 +569,6 @@
         "venue": "AAAI ICWSM'22, 2022",
         "citations": 25,
         "scholar_id": "dcjrz5MAAAAJ:wbdj-CoPYUoC"
-      },
-      {
-        "title": "A semantic embedding space based on large language models for modelling human beliefs",
-        "year": "2025",
-        "venue": "Nature Human Behaviour 9 (9), 1928-1940, 2025",
-        "citations": 24,
-        "scholar_id": "dcjrz5MAAAAJ:JQOojiI6XY0C"
       },
       {
         "title": "\" Trust me, I have a Ph. D.\": A Propensity Score Analysis on the Halo Effect of Disclosing One's Offline Social Status in Online Communities",
@@ -774,6 +774,13 @@
         "scholar_id": "dcjrz5MAAAAJ:9yKSN-GCB0IC"
       },
       {
+        "title": "A Cross-Cultural Comparison of LLM-based Public Opinion Simulation: Evaluating Chinese and U.S. Models on Diverse Societies",
+        "year": "2025",
+        "venue": "2025 IEEE International Conference on Data Mining Workshops (ICDMW), 2025",
+        "citations": 6,
+        "scholar_id": "dcjrz5MAAAAJ:uLbwQdceFCQC"
+      },
+      {
         "title": "Efforts towards automatically generating personas in real-time using actual user data",
         "year": "2016",
         "venue": "Qatar Foundation Annual Research Conference Proceedings Volume 2016 Issue 1 …, 2016",
@@ -788,6 +795,13 @@
         "scholar_id": "dcjrz5MAAAAJ:NaGl4SEjCO4C"
       },
       {
+        "title": "Behavior is not enough: A mechanism-based evaluation of social norm emergence in LLM societies",
+        "year": "2026",
+        "venue": "arXiv preprint arXiv:2609.26481, 2026",
+        "citations": 5,
+        "scholar_id": "dcjrz5MAAAAJ:URolC5Kub84C"
+      },
+      {
         "title": "Understanding Moral Reasoning Trajectories in Large Language Models: Toward Probing-Based Explainability",
         "year": "2026",
         "venue": "Accepted to EMNLP'26 Findings, 2026",
@@ -800,13 +814,6 @@
         "venue": "arXiv preprint arXiv:2603.11253, 2026",
         "citations": 5,
         "scholar_id": "dcjrz5MAAAAJ:tzM49s52ZIMC"
-      },
-      {
-        "title": "A Cross-Cultural Comparison of LLM-based Public Opinion Simulation: Evaluating Chinese and U.S. Models on Diverse Societies",
-        "year": "2025",
-        "venue": "2025 IEEE International Conference on Data Mining Workshops (ICDMW), 2025",
-        "citations": 5,
-        "scholar_id": "dcjrz5MAAAAJ:uLbwQdceFCQC"
       },
       {
         "title": "Identifying Regional Trends in Avatar Customization",
@@ -828,13 +835,6 @@
         "venue": "US Patent App. 14/323,186, 2015",
         "citations": 5,
         "scholar_id": "dcjrz5MAAAAJ:4JMBOYKVnBMC"
-      },
-      {
-        "title": "Behavior is not enough: A mechanism-based evaluation of social norm emergence in LLM societies",
-        "year": "2026",
-        "venue": "arXiv preprint arXiv:2609.26481, 2026",
-        "citations": 4,
-        "scholar_id": "dcjrz5MAAAAJ:URolC5Kub84C"
       },
       {
         "title": "Rematch: Robust and Efficient Matching of Local Knowledge Graphs to Improve Structural and Semantic Similarity",
@@ -970,11 +970,25 @@
         "scholar_id": "dcjrz5MAAAAJ:bFI3QPDXJZMC"
       },
       {
+        "title": "What Happens to Achievement Rates When Games Join PlayStation Plus or Xbox Game Pass?",
+        "year": "2026",
+        "venue": "Accepted to CHI'27; arXiv preprint arXiv:2612.36059, 2026",
+        "citations": 0,
+        "scholar_id": "dcjrz5MAAAAJ:AvfA0Oy_GE0C"
+      },
+      {
         "title": "What Crosses Borders on Netflix? Origins, Markets, and Genre Signatures",
         "year": "2026",
         "venue": "Accepted to ICWSM'27; arXiv preprint arXiv:2612.04986, 2026",
         "citations": 0,
         "scholar_id": "dcjrz5MAAAAJ:vDijr-p_gm4C"
+      },
+      {
+        "title": "The science on AI consciousness must acknowledge uncertainty",
+        "year": "2026",
+        "venue": "Nature, Volume 659, Issue 8142, pp. 1180-1180 659, 1180, 2026",
+        "citations": 0,
+        "scholar_id": "dcjrz5MAAAAJ:BUYA1_V_uYcC"
       },
       {
         "title": "When the Rule-Maker Runs the World Championship: Late Patches and Procedural Accountability in League of Legends",
@@ -1053,11 +1067,11 @@
     "scholar_id": "FYtw3zkAAAAJ",
     "display_name": "Jisun AN",
     "affiliation": "Assistant Professor at Luddy School of Informatics, Computing, and Engineering",
-    "total_citations": 6527,
+    "total_citations": 6534,
     "h_index": 45,
     "i10_index": 86,
     "num_publications": 159,
-    "fetched_in_seconds": 5.0,
+    "fetched_in_seconds": 5.8,
     "publications": [
       {
         "title": "Is ChatGPT better than Human Annotators? Potential and Limitations of ChatGPT in Explaining Implicit Hate Speech",
@@ -1165,18 +1179,18 @@
         "scholar_id": "FYtw3zkAAAAJ:YOwf2qJgpHMC"
       },
       {
+        "title": "Sharing political news: the balancing act of intimacy and socialization in selective exposure",
+        "year": "2014",
+        "venue": "EPJ Data Science 3 (1), 12, 2014",
+        "citations": 120,
+        "scholar_id": "FYtw3zkAAAAJ:5nxA0vEk-isC"
+      },
+      {
         "title": "Persona Perception Scale: Development and Exploratory Validation of an Instrument for Evaluating Individuals’ Perceptions of Personas",
         "year": "2020",
         "venue": "International Journal of Human-Computer Studies 141, 102437, 2020",
         "citations": 119,
         "scholar_id": "FYtw3zkAAAAJ:M05iB0D1s5AC"
-      },
-      {
-        "title": "Sharing political news: the balancing act of intimacy and socialization in selective exposure",
-        "year": "2014",
-        "venue": "EPJ Data Science 3 (1), 12, 2014",
-        "citations": 119,
-        "scholar_id": "FYtw3zkAAAAJ:5nxA0vEk-isC"
       },
       {
         "title": "Visualizing media bias through Twitter",
@@ -1196,7 +1210,7 @@
         "title": "Assessing the Accuracy of Four Popular Face Recognition Tools for Inferring Gender, Age, and Race.",
         "year": "2018",
         "venue": "ICWSM, 624-627, 2018",
-        "citations": 102,
+        "citations": 103,
         "scholar_id": "FYtw3zkAAAAJ:blknAaTinKkC"
       },
       {
@@ -1238,7 +1252,7 @@
         "title": "# greysanatomy vs.# yankees: Demographics and Hashtag Use on Twitter",
         "year": "2016",
         "venue": "ICWSM-2016, 2016",
-        "citations": 81,
+        "citations": 82,
         "scholar_id": "FYtw3zkAAAAJ:IjCSPb-OGe4C"
       },
       {
@@ -1336,7 +1350,7 @@
         "title": "Precision Public Health Campaign: Delivering Persuasive Messages to Relevant Segments Through Targeted Advertisements on Social Media",
         "year": "2021",
         "venue": "JMIR Formative Research 5 (9), e22313, 2021",
-        "citations": 49,
+        "citations": 48,
         "scholar_id": "FYtw3zkAAAAJ:bFI3QPDXJZMC"
       },
       {
@@ -1361,18 +1375,18 @@
         "scholar_id": "FYtw3zkAAAAJ:hC7cP41nSMkC"
       },
       {
+        "title": "Demographics of news sharing in the us twittersphere",
+        "year": "2017",
+        "venue": "Proceedings of the 28th ACM conference on hypertext and social media, 195-204, 2017",
+        "citations": 46,
+        "scholar_id": "FYtw3zkAAAAJ:maZDTaKrznsC"
+      },
+      {
         "title": "Two tales of the world: Comparison of widely used world news datasets gdelt and eventregistry",
         "year": "2016",
         "venue": "Proceedings of the International AAAI Conference on Web and Social Media 10 …, 2016",
         "citations": 46,
         "scholar_id": "FYtw3zkAAAAJ:roLk4NBRz8UC"
-      },
-      {
-        "title": "Demographics of news sharing in the us twittersphere",
-        "year": "2017",
-        "venue": "Proceedings of the 28th ACM conference on hypertext and social media, 195-204, 2017",
-        "citations": 45,
-        "scholar_id": "FYtw3zkAAAAJ:maZDTaKrznsC"
       },
       {
         "title": "A Survey on Predicting the Factuality and the Bias of News Media",
@@ -1487,18 +1501,18 @@
         "scholar_id": "FYtw3zkAAAAJ:u-x6o8ySG0sC"
       },
       {
+        "title": "Inferring social media users’ demographics from profile pictures: A Face++ analysis on Twitter users",
+        "year": "2017",
+        "venue": "Proceedings of 17th International Conference on Electronic Business, 2017",
+        "citations": 29,
+        "scholar_id": "FYtw3zkAAAAJ:eQOLeE2rZwMC"
+      },
+      {
         "title": "The impact of toxic trolling comments on anti-vaccine YouTube videos",
         "year": "2024",
         "venue": "Scientific Reports 14 (1), 5088, 2024",
         "citations": 28,
         "scholar_id": "FYtw3zkAAAAJ:vRqMK49ujn8C"
-      },
-      {
-        "title": "Inferring social media users’ demographics from profile pictures: A Face++ analysis on Twitter users",
-        "year": "2017",
-        "venue": "Proceedings of 17th International Conference on Electronic Business, 2017",
-        "citations": 28,
-        "scholar_id": "FYtw3zkAAAAJ:eQOLeE2rZwMC"
       },
       {
         "title": "Findings of a user study of automatically generated personas",
@@ -1513,6 +1527,13 @@
         "venue": "Proceedings of the International AAAI Conference on Web and Social Media 15 …, 2021",
         "citations": 26,
         "scholar_id": "FYtw3zkAAAAJ:cFHS6HbyZ2cC"
+      },
+      {
+        "title": "A semantic embedding space based on large language models for modelling human beliefs",
+        "year": "2025",
+        "venue": "Nature Human Behaviour 9 (9), 1928-1940, 2025",
+        "citations": 25,
+        "scholar_id": "FYtw3zkAAAAJ:eJXPG6dFmWUC"
       },
       {
         "title": "YouNICon: YouTube’s CommuNIty of Conspiracy Videos",
@@ -1534,13 +1555,6 @@
         "venue": "International Conference on Social Informatics, 38-53, 2018",
         "citations": 25,
         "scholar_id": "FYtw3zkAAAAJ:k_IJM867U9cC"
-      },
-      {
-        "title": "A semantic embedding space based on large language models for modelling human beliefs",
-        "year": "2025",
-        "venue": "Nature Human Behaviour 9 (9), 1928-1940, 2025",
-        "citations": 24,
-        "scholar_id": "FYtw3zkAAAAJ:eJXPG6dFmWUC"
       },
       {
         "title": "Are personas done?: Evaluating the usefulness of personas in the age of online analytics",
@@ -1732,11 +1746,25 @@
         "scholar_id": "FYtw3zkAAAAJ:MXK_kJrjxJIC"
       },
       {
+        "title": "A Cross-Cultural Comparison of LLM-Based Public Opinion Simulation: Evaluating Chinese and US Models on Diverse Societies",
+        "year": "2025",
+        "venue": "2025 IEEE International Conference on Data Mining Workshops (ICDMW), 147-156, 2025",
+        "citations": 6,
+        "scholar_id": "FYtw3zkAAAAJ:t6usbXjVLHcC"
+      },
+      {
         "title": "Efforts towards automatically generating personas in real-time using actual user data",
         "year": "2016",
         "venue": "Qatar Foundation Annual Research Conference Proceedings 2016 (1), 2016",
         "citations": 6,
         "scholar_id": "FYtw3zkAAAAJ:TFP_iSt0sucC"
+      },
+      {
+        "title": "Behavior is Not Enough: A Mechanism-Based Evaluation of Social Norm Emergence in LLM Societies",
+        "year": "2026",
+        "venue": "arXiv preprint arXiv:2609.26481, 2026",
+        "citations": 5,
+        "scholar_id": "FYtw3zkAAAAJ:WqliGbK-hY8C"
       },
       {
         "title": "Privacybench: A conversational benchmark for evaluating privacy in personalized ai",
@@ -1760,13 +1788,6 @@
         "scholar_id": "FYtw3zkAAAAJ:AXPGKjj_ei8C"
       },
       {
-        "title": "A Cross-Cultural Comparison of LLM-Based Public Opinion Simulation: Evaluating Chinese and US Models on Diverse Societies",
-        "year": "2025",
-        "venue": "2025 IEEE International Conference on Data Mining Workshops (ICDMW), 147-156, 2025",
-        "citations": 5,
-        "scholar_id": "FYtw3zkAAAAJ:t6usbXjVLHcC"
-      },
-      {
         "title": "Token-Ensemble Text Generation: On Attacking the Automatic AI-Generated Text Detection",
         "year": "2024",
         "venue": "arXiv preprint arXiv:2402.11167, 2024",
@@ -1786,13 +1807,6 @@
         "venue": "Computation+ Journalism Symposium, 2016",
         "citations": 5,
         "scholar_id": "FYtw3zkAAAAJ:e5wmG9Sq2KIC"
-      },
-      {
-        "title": "Behavior is Not Enough: A Mechanism-Based Evaluation of Social Norm Emergence in LLM Societies",
-        "year": "2026",
-        "venue": "arXiv preprint arXiv:2609.26481, 2026",
-        "citations": 4,
-        "scholar_id": "FYtw3zkAAAAJ:WqliGbK-hY8C"
       },
       {
         "title": "Rematch: Robust and Efficient Matching of Local Knowledge Graphs to Improve Structural and Semantic Similarity",

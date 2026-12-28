@@ -1181,8 +1181,8 @@
   "method-for-predicting-reactiveness-of-users-of-mobile-devices-for-mobile-messagi": {
     "title": "Method for predicting reactiveness of users of mobile devices for mobile messaging",
     "abstract": null,
-    "method": "fail",
-    "matched_title": null,
+    "method": "fail-mismatch",
+    "matched_title": "Sending messages to mobile users in disconnected ad-hoc wireless networks",
     "doi": null,
     "openalex_id": null
   },
@@ -1258,11 +1258,12 @@
   },
   "inferring-social-media-users-demographics-from-profile-pictures-a-face-analysis-": {
     "title": "Inferring social media users’ demographics from profile pictures: A Face++ analysis on Twitter users",
-    "abstract": null,
-    "method": "fail",
-    "matched_title": null,
+    "matched_title": "Inferring social media users' demographics from profile pictures: A Face++ analysis on twitter users",
+    "abstract": "In this research, we evaluate the applicability of using facial recognition of social media account profile pictures to infer the demographic attributes of gender, race, and age of the account owners leveraging a commercial and well-known image service, specifically Face++. Our goal is to determine the feasibility of this approach for actual system implementation. Using a dataset of approximately 10,000 Twitter profile pictures, we use Face++ to classify this set of images for gender, race, and age. We determine that about 30% of these profile pictures contain identifiable images of people using the current state-of-the-art automated means. We then employ human evaluations to manually tag both the set of images that were determined to contain faces and the set that was determined not to contain faces, comparing the results to Face++. Of the thirty percent that Face++ identified as containing a face, about 80% are more likely than not the account holder based on our manual classification, with a variety of issues in the remaining 20%. Of the images that Face++ was unable to detect a face, we isolate a variety of likely issues preventing this detection, when a face actually appeared in the image. Overall, we find the applicability of automatic facial recognition to infer demographics for system development to be problematic, despite the reported high accuracy achieved for image test collections",
+    "method": "openalex-title",
     "doi": null,
-    "openalex_id": null
+    "openalex_id": "https://openalex.org/W2896103087",
+    "overlap": 0.78
   },
   "viewed-by-too-many-or-viewed-too-little-using-information-dissemination-for-audi": {
     "title": "Viewed by too many or viewed too little: Using information dissemination for audience segmentation",
@@ -1387,8 +1388,8 @@
   "method-system-and-computer-readable-storage-mediums-for-estimating-a-route": {
     "title": "Method, system and computer-readable storage mediums for estimating a route",
     "abstract": null,
-    "method": "fail",
-    "matched_title": null,
+    "method": "fail-mismatch",
+    "matched_title": "Copyright in computer-readable works",
     "doi": null,
     "openalex_id": null
   },
@@ -1405,8 +1406,8 @@
   "system-and-method-for-extracting-users-of-similar-interests-between-various-type": {
     "title": "System and method for extracting users of similar interests between various types of web servers",
     "abstract": null,
-    "method": "fail",
-    "matched_title": null,
+    "method": "fail-mismatch",
+    "matched_title": "SyntTax: a web server linking synteny to prokaryotic taxonomy",
     "doi": null,
     "openalex_id": null
   },
@@ -1898,8 +1899,8 @@
   "considering-interference-and-li-k-q-lit-f-m-lti-r-di-link-quality-of-multi-radio": {
     "title": "Considering Interference and Li k Q lit f M lti R di Link Quality of Multi-Radio Wireless Mesh Networks",
     "abstract": null,
-    "method": "fail",
-    "matched_title": null,
+    "method": "fail-mismatch",
+    "matched_title": "Performance Limits of Outdoor Wireless Optical Communication Links through Scattering and Turbulent Channels",
     "doi": null,
     "openalex_id": null
   },
@@ -2003,5 +2004,31 @@
     "doi": "https://doi.org/10.18653/2026.findings-emnlp.1031",
     "openalex_id": "https://openalex.org/W7224599007",
     "overlap": 0.5
+  },
+  "what-happens-to-achievement-rates-when-games-join-playstation-plus-or-xbox-game-": {
+    "title": "What Happens to Achievement Rates When Games Join PlayStation Plus or Xbox Game Pass?",
+    "matched_title": "What Happens to Achievement Rates When Games Join PlayStation Plus or Xbox Game Pass?",
+    "abstract": "Achievement completion rates are often read as stable game properties, but they describe whichever accounts the platform has counted so far. Using over 19,100 Wayback Machine captures, we compare games entering two subscription services, PlayStation Plus and Xbox Game Pass, with matched controls. Archives and matching retain 131 of 570 linked paid PlayStation entries. For 52 games at first subscription exposure, a frame defined after initial exploratory analysis, completion changes by -7.10 pp (-35% of baseline), and -3.36 pp across all 131. The decline appears within 90 days, persists after exit, and is smaller for a game's most commonly earned achievements. A smaller Xbox replication agrees in direction. As achievements cannot be un-earned, a falling rate signals accounts new to the game with below-average attainment. As quasi-experimental associations, they mean that studies using completion rates as difficulty or engagement measures should report each rate's population, observation date, and catalog history.",
+    "method": "openalex-title",
+    "doi": "https://doi.org/10.48550/arxiv.2612.36059",
+    "openalex_id": "https://openalex.org/W7254009123",
+    "overlap": 0.8
+  },
+  "what-crosses-borders-on-netflix-origins-markets-and-genre-signatures": {
+    "title": "What Crosses Borders on Netflix? Origins, Markets, and Genre Signatures",
+    "matched_title": "What Crosses Borders on Netflix? Origins, Markets, and Genre Signatures",
+    "abstract": "Global streaming platforms now shape which countries' content becomes visible abroad. A long-standing debate asks whether such platforms broaden cross-border exposure or repackage existing hierarchies. Prior work has compared national markets in aggregate or fit gravity models to bilateral flows, leaving open which titles travel from where to where. We answer this at the title level. Using nearly 440,000 weekly Netflix Top-10 entries from 94 markets over 236 weeks, we ask whether each title enters each foreign market's chart. These charts capture platform-mediated visibility, the joint result of catalog availability, audience demand, and algorithmic exposure. We report three findings. First, stable country baselines carry most of the predictive signal. The producing country matters most, the watching market less, and title content adds a modest but robust increment. Surprisingly, country-pair proximity, such as distance and shared language, adds little beyond these baselines, and this pattern replicates on Steam's game charts. Second, a few origin-genre combinations travel beyond what origin and genre separately predict. They are Korean drama and Japanese action and family films. Third, markets with strong domestic production respond differently. Korea and Japan receive fewer than half of foreign global hits, and those reaching Korea arrive nearly three weeks after their global debut. The United States and India receive about 70% of them within a week on average. Cross-border visibility on Netflix thus sits between the two views, structured by specific origin-genre signatures on top of a stable origin-and-consumer hierarchy.",
+    "method": "openalex-title",
+    "doi": "https://doi.org/10.48550/arxiv.2612.04986",
+    "openalex_id": "https://openalex.org/W7242542658",
+    "overlap": 0.57
+  },
+  "the-science-on-ai-consciousness-must-acknowledge-uncertainty": {
+    "title": "The science on AI consciousness must acknowledge uncertainty",
+    "abstract": null,
+    "method": "fail",
+    "matched_title": null,
+    "doi": null,
+    "openalex_id": null
   }
 }

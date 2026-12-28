@@ -2990,6 +2990,7 @@ cogbias-measuring-and-mitigating-cognitive-bias-in-large-language-models:
   - dataset
   scholar_ids:
   - FYtw3zkAAAAJ:tkaPQYYpVKoC
+  - dcjrz5MAAAAJ:uWiczbcajpAC
   description: LLMs show cognitive biases in behavior, but where are those biases encoded internally, and can they be removed? We introduce CogBias, a benchmark covering four bias families (Judgment, Information
     Processing, Social, Response), and show via linear probes that biases occupy separable directions in activation space. Activation steering reduces bias 26 to 32% with minimal capability loss.
   authors: Fan Huang, Songheng Zhang, Haewoon Kwak, Jisun An
@@ -3232,6 +3233,7 @@ behavior-is-not-enough-a-mechanism-based-evaluation-of-social-norm-emergence-in-
   - llm
   scholar_ids:
   - FYtw3zkAAAAJ:WqliGbK-hY8C
+  - dcjrz5MAAAAJ:URolC5Kub84C
   authors: Rasika Muralidharan, Haewoon Kwak, Jisun An
   link:
     url: https://arxiv.org/abs/2609.26481
@@ -3291,9 +3293,39 @@ same-symptoms-different-severity-investigating-gendered-cue-effects-on-llms-in-d
   - nlp
   scholar_ids:
   - FYtw3zkAAAAJ:ye4kPcJQO24C
+  - dcjrz5MAAAAJ:epqYDVWIO7EC
   authors: Migyeong Kang, Sihyeon Yang, Minseok Kim, Jisun An, Haewoon Kwak, Jinyoung Han
   link:
     url: https://aclanthology.org/2026.findings-emnlp.1031/
     venue: 'Findings of the Association for Computational Linguistics: EMNLP 2026'
   image: same-symptoms-different-severity-investigating-gendered-cue-.webp
-  description: If the same depressive post signals a different gender, does an LLM rate its severity differently? Injecting explicit and implicit gender cues into social media posts, we find they systematically shift LLM severity predictions, raising the risk of missing severe cases. FairDep, a symptom-grounded reasoning scaffold, makes predictions steadier.
+  description: If the same depressive post signals a different gender, does an LLM rate its severity differently? Injecting explicit and implicit gender cues into social media posts, we find they systematically
+    shift LLM severity predictions, raising the risk of missing severe cases. FairDep, a symptom-grounded reasoning scaffold, makes predictions steadier.
+what-happens-to-achievement-rates-when-games-join-playstation-plus-or-xbox-game-:
+  title: What Happens to Achievement Rates When Games Join PlayStation Plus or Xbox Game Pass?
+  tags:
+  - user-behavior
+  scholar_ids:
+  - dcjrz5MAAAAJ:AvfA0Oy_GE0C
+  authors: Haewoon Kwak
+  link:
+    url: https://arxiv.org/abs/2612.36059
+    venue: arXiv
+  image: what-happens-to-achievement-rates-when-games-join-playstatio.webp
+what-crosses-borders-on-netflix-origins-markets-and-genre-signatures:
+  title: What Crosses Borders on Netflix? Origins, Markets, and Genre Signatures
+  tags:
+  - user-behavior
+  scholar_ids:
+  - dcjrz5MAAAAJ:vDijr-p_gm4C
+  authors: Haewoon Kwak
+  link:
+    url: https://arxiv.org/abs/2612.04986
+    venue: arXiv
+  image: what-crosses-borders-on-netflix-origins-markets-and-genre-si.webp
+the-science-on-ai-consciousness-must-acknowledge-uncertainty:
+  title: The science on AI consciousness must acknowledge uncertainty
+  tags:
+  - user-behavior
+  scholar_ids:
+  - dcjrz5MAAAAJ:BUYA1_V_uYcC
